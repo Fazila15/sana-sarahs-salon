@@ -1,5 +1,5 @@
 "use client";
-npm i @vercel/analytics
+
 
 import React from "react";
 import { motion } from "framer-motion";
