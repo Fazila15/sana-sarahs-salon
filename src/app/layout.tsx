@@ -3,6 +3,7 @@ import type { Metadata } from "next";
 import Script from "next/script"; // ⭐ zaroori
 import BackgroundVideo from "@/app/components/BackgroundVideo";
 import SiteHeader from "@/app/components/SiteHeader";
+import { Analytics } from "@vercel/analytics/next"
 
 export const metadata: Metadata = {
   title: "Sana Sarah's Salon & Studio",
